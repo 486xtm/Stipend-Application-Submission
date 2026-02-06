@@ -192,3 +192,58 @@ The handoff record represents what a downstream system needs to process the appl
 3. **API Endpoint**: `app/api/applications/route.ts`
 4. **Data Storage**: `lib/data-store.ts`
 5. **Tests**: `__tests__/business-rules.test.ts`
+
+---
+
+## Next Steps
+
+If I had more time, here are the improvements I would prioritize:
+
+### 1. **Enhanced Validation**
+- Add real-time field validation with visual feedback as users type
+- Implement more sophisticated SSN validation patterns
+- Add phone number formatting (auto-insert dashes/parentheses)
+- Validate ZIP codes against state selections
+
+### 2. **Improved Error Handling**
+- Add detailed error messages for specific validation failures
+- Implement retry logic for failed API submissions
+- Add network error detection and user-friendly messages
+- Log errors to a monitoring service (in production)
+
+### 3. **User Experience Enhancements**
+- Add form auto-save to localStorage (prevent data loss on refresh)
+- Implement progress indicator showing form completion percentage
+- Add confirmation dialog before form submission
+- Create a "Review" step before final submission
+- Add print/PDF export of submitted application
+
+### 4. **Security Improvements**
+- Implement rate limiting on the API endpoint
+- Add CSRF token protection
+- Encrypt sensitive data in memory storage
+- Add input sanitization to prevent XSS attacks
+- Implement proper API key rotation mechanism
+
+### 5. **Testing Expansion**
+- Add integration tests for the full application flow
+- Implement E2E tests using Playwright or Cypress
+- Add accessibility testing (WCAG compliance)
+- Test error scenarios and edge cases more thoroughly
+- Add performance testing for form submission
+
+### 6. **Production Readiness**
+- Replace in-memory storage with a real database (PostgreSQL)
+- Add proper logging and monitoring
+- Implement audit trail for all applications
+- Add admin dashboard to view/manage applications
+- Set up CI/CD pipeline for automated testing and deployment
+- Add environment-specific configurations
+- Implement proper secrets management
+
+### 7. **Feature Additions**
+- Allow users to save draft applications and return later
+- Add email notifications for application status updates
+- Implement application status tracking page
+- Add document upload capability for supporting materials
+- Create admin review interface for manual review cases
